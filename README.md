@@ -3,8 +3,9 @@ Presentación Principal Gabriel Rodríguez Padrón
 
 # Bienvenido, soy Gabriel Enrique Rodríguez Padrón
 
-### 🚀 Desarrollador Full Stack/Páginas Web/Programas
-Soy un apasionado por las nuevas tecnologías, y del desarrollo de soluciones digitales,
+### 🚀 Desarrollador Full Stack / Páginas Web / Programas
+Soy un apasionado por las nuevas tecnologías y el desarrollo de soluciones digitales, siempre en busca de la mejora continua y la exploración de herramientas emergentes. Mi enfoque combina la curiosidad técnica con las mejores prácticas de ingeniería, lo que me permite adaptarme rápidamente a nuevos entornos y construir aplicaciones modernas, limpias y mantenibles.
+
 ---
 
 ### 🛠️ Tecnologías y Herramientas
@@ -23,8 +24,9 @@ Soy un apasionado por las nuevas tecnologías, y del desarrollo de soluciones di
 ### ⚡ Sobre mí
 
 - 🔭 Actualmente estoy estudiando: **Ingeniería informática Universidad Europea**
-- 🌱 Estoy aprendiendo: **Últimamente me estoy centrando por mi cuenta en todo tipo de IA, además de mis estudios en la carrera(Python,C++...)**
-- 📫 Cómo contactarme: **(email) gabrielerp177@gmail.com** o en [LinkedIn](https://www.linkedin.com/in/tu-perfil)
+- 🌱 Estoy aprendiendo: **Últimamente me estoy centrando por mi cuenta en todo tipo de IA con cursos certificados, además de mis estudios en la carrera (Python, C++...)**
+
+- 📫 Cómo contactarme: **(email) gabrielerp177@gmail.com** o en [LinkedIn](https://www.linkedin.com/in/gabriel-enrique-rodríguez-padrón-ba70402b5/)
 
 ---
 
